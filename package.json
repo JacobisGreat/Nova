@@ -12,18 +12,24 @@
     "setup-db": "node setup-database.js"
   },
   "dependencies": {
-    "node-telegram-bot-api": "^0.66.0",
+    "@solana/web3.js": "^1.98.2",
+    "bs58": "^5.0.0",
+    "cors": "^2.8.5",
+    "crypto-js": "^4.2.0",
+    "dotenv": "^16.3.1",
     "express": "^4.18.2",
     "fs-extra": "^11.2.0",
-    "sqlite3": "^5.1.6",
-    "uuid": "^9.0.1",
-    "dotenv": "^16.3.1",
-    "cors": "^2.8.5",
     "helmet": "^7.1.0",
-    "rate-limiter-flexible": "^2.4.2"
+    "javascript-obfuscator": "^4.1.1",
+    "node-fetch": "^2.7.0",
+    "node-telegram-bot-api": "^0.66.0",
+    "rate-limiter-flexible": "^2.4.2",
+    "sqlite3": "^5.1.6",
+    "uuid": "^9.0.1"
   },
   "devDependencies": {
-    "nodemon": "^3.0.2"
+    "nodemon": "^3.0.2",
+    "terser": "^5.43.1"
   },
   "keywords": [
     "telegram",
@@ -36,4 +42,4 @@
   ],
   "author": "Nova Sniper Team",
   "license": "MIT"
-} 
+}
