@@ -145,16 +145,26 @@ All configuration is done through environment variables (see `.env.example`):
 - **Obfuscation**: javascript-obfuscator + Terser
 - **Security middleware**: Helmet, CORS, rate-limiter-flexible
 
-## Educational Takeaways
+## Attack Techniques Demonstrated
 
-This project demonstrates several real-world attack techniques:
+This project replicates the following real-world techniques I observed scammers using:
 
 - **Social engineering** — disguising a drainer as a legitimate trading tool
 - **Session hijacking** — stealing authentication cookies via JavaScript
 - **DOM scraping** — extracting sensitive data from a web app's UI
 - **Automated transaction initiation** — programmatically filling and submitting withdrawal forms
 - **Code obfuscation** — making malicious payloads harder to analyze
-- **Multi-tier fund laundering** — splitting stolen funds across wallets automatically
+- **Multi-tier fund distribution** — splitting stolen funds across wallets automatically
 - **Bookmarklet abuse** — using a trusted browser feature as an attack vector
+- **Telegram bot as C2** — using a messaging platform for operator management and data exfiltration
 
-Understanding these techniques is critical for building defenses such as CSP headers, SameSite cookie attributes, bookmarklet detection, transaction confirmation flows, and user education.
+## How Platforms Can Defend Against This
+
+If you're a developer or security engineer, here's what would break this toolkit:
+
+- **`SameSite=Strict` cookies** — prevents the bookmarklet from reading session tokens
+- **Content Security Policy headers** — blocks inline scripts and unauthorized fetch calls
+- **Withdrawal confirmation via email/2FA** — stops automated withdrawal submissions
+- **Rate limiting on sensitive actions** — detects rapid page navigation patterns
+- **Bookmarklet/injected script detection** — monitor for unexpected DOM mutations or `javascript:` URI execution
+- **Telegram bot network analysis** — detect patterns of bot-based phishing link distribution
