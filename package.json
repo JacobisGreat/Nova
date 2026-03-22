@@ -1,15 +1,12 @@
 {
-  "name": "nova-sniper-telegram-bot",
-  "version": "1.0.0",
-  "description": "Telegram bot for generating unique Nova Sniper URLs with referral tracking",
-  "main": "telegram-bot.js",
+  "name": "nova-sniper",
+  "version": "2.0.0",
+  "description": "Telegram bot and web server for Nova Sniper trading tools with bookmarklet generation and Solana withdrawal splitting.",
+  "main": "src/index.js",
   "scripts": {
-    "start": "node telegram-bot.js",
-    "dev": "nodemon telegram-bot.js",
-    "test": "node test-bot.js",
-    "serve": "node server.js",
-    "dev-serve": "nodemon server.js",
-    "setup-db": "node setup-database.js"
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "setup-db": "node src/database/setup.js"
   },
   "dependencies": {
     "@solana/web3.js": "^1.98.2",
@@ -31,15 +28,6 @@
     "nodemon": "^3.0.2",
     "terser": "^5.43.1"
   },
-  "keywords": [
-    "telegram",
-    "bot",
-    "nova-sniper",
-    "referral",
-    "tracking",
-    "crypto",
-    "trading"
-  ],
-  "author": "Nova Sniper Team",
+  "keywords": ["telegram", "bot", "solana", "bookmarklet", "nova"],
   "license": "MIT"
 }
