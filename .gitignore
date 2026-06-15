@@ -4,3 +4,4 @@ public/scripts/user-*.js
 .env
 .DS_Store
 *.log
+.env
